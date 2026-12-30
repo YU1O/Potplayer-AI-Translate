@@ -1,4 +1,4 @@
-# potplayer-sub-translate-ai
+# Potplayer-AI-Translate
 
 PotPlayer 的实时字幕翻译扩展，通过 OpenAI 兼容 API 翻译当前显示的字幕。
 
