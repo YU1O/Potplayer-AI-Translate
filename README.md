@@ -48,7 +48,8 @@ PotPlayer 的实时字幕翻译扩展，通过 OpenAI 兼容 API 翻译当前显
 ## 上游同步基线
 
 - 上游仓库：[Felix3322/PotPlayer_ChatGPT_Translate](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate)
-- 已同步到的上游提交：`3eedfa414d9d77f6f27efa9ef30de83b3862e9cc`（2026-11-29，合并 PR #123：过滤后的字幕行返回零宽空格隐藏；位于 `v1.9.5` 之后、`v1.9.6` 之前的 master 状态）
+- 最初基于的上游版本：**v1.9.2**（提交 `12248c918760e0b2c3751e4527af2f5599eddfb8`，2026-03-15；`v1.9.2-release2` 仅更换安装包格式，脚本未变）的本地修改版
+- 当前已同步到的上游提交：`3eedfa414d9d77f6f27efa9ef30de83b3862e9cc`（2026-11-29，合并 PR #123：过滤后的字幕行返回零宽空格隐藏；位于 `v1.9.5` 之后、`v1.9.6` 之前的 master 状态）
 - 已包含的上游功能：v1.9.4 上下文字幕条数、v1.9.5 `thinking=auto/enabled/disabled`、v1.9.6 字幕预过滤与过滤后空行隐藏
 - 尚未移植的上游后续提交：`afd086f9c652f81bc35a010408cf1fcefbed062d` / `eca4f33b0323301866e9c1861818cbeebd7c0519`（`v1.9.6` 发布，2026-12-14），内容主要是官方 OpenAI GPT-6 Luna 默认预设迁移与请求格式适配；本地默认值已清空，暂不使用官方预设
 
